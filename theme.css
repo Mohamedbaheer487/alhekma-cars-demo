@@ -1,0 +1,45 @@
+/* Al Hekma - night navy, signal yellow, condensed type */
+:root{--scheme:dark;--bg:#0d1b2e;--bg2:#112338;--card:#14283f;--line:rgba(255,255,255,.09);--line2:rgba(255,204,0,.35);--tx:#eef3f8;--tx2:#cfd9e4;--mut:#8ea2b8;--acc:#ffcc00;--acc2:#ffd84d;--accTx:#0d1b2e;--btn:#ffcc00;--in:#0f2034;--glow:rgba(255,204,0,.07);--disp:'Barlow Condensed',sans-serif;--dispAr:'Changa',var(--ar);--dispW:800;--r:10px;--rb:8px}
+html[lang=en] h1,html[lang=en] h2{font-weight:700;text-transform:uppercase;letter-spacing:.01em;line-height:.98}
+html[lang=en] .hero h1{font-size:clamp(48px,6.4vw,96px)}
+.brand b{font-family:var(--dispAr);font-weight:800}
+html[lang=en] .brand b{font-family:var(--disp);text-transform:uppercase;letter-spacing:.06em;font-size:22px}
+.hero.cine .hero-media:after{background:linear-gradient(90deg,rgba(13,27,46,.92),rgba(13,27,46,.3) 70%),linear-gradient(0deg,#0d1b2e,transparent 40%)}
+html[dir=rtl] .hero.cine .hero-media:after{background:linear-gradient(270deg,rgba(13,27,46,.92),rgba(13,27,46,.3) 70%),linear-gradient(0deg,#0d1b2e,transparent 40%)}
+.hero.cine .stats b{color:var(--acc);font-family:var(--disp)}
+.marquee{background:var(--acc);border:0}.mq div{color:#0d1b2e;font-family:var(--disp);font-weight:700;font-size:22px;letter-spacing:.08em;text-transform:uppercase}.mq i{color:#0d1b2e}
+.marquee:after{content:"";display:block;height:6px;background:repeating-linear-gradient(90deg,#0d1b2e 0 30px,transparent 30px 60px)}
+.why-c .n{font-family:var(--disp);color:var(--acc);font-size:34px}
+.stars{color:var(--acc)}
+.foot{background:#08121f}
+/* fleet */
+.fleet{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.35fr 1fr;gap:24px;align-items:start}
+.fl-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.fl-tabs button{padding:9px 16px;border:1px solid var(--line2);border-radius:8px;font-weight:600;font-size:14px}
+.fl-tabs button.on{background:var(--acc);color:#0d1b2e;border-color:var(--acc)}
+.fl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.car{display:grid;text-align:start;background:var(--card);border:2px solid transparent;border-radius:12px;overflow:hidden;transition:.2s}
+.car img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.car-t{padding:10px 12px;display:grid;gap:2px}.car-t b{font-size:15px}.car-t small{color:var(--mut);font-size:12px}
+.car-t i{font-style:normal}.car-t i.yes{color:#5ee39a}.car-t i.no{color:#ff8a7a}
+.car:hover{transform:translateY(-3px)}
+.car.on{border-color:var(--acc);box-shadow:0 0 0 4px rgba(255,204,0,.15)}
+.car.x img{filter:grayscale(1) brightness(.6)}
+.fl-right{position:sticky;top:90px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;display:grid;gap:12px}
+.fl-sum{display:grid;grid-template-columns:110px 1fr;gap:14px;align-items:center;padding-bottom:12px;border-bottom:1px dashed var(--line2)}
+.fl-sum img{width:110px;height:84px;object-fit:cover;border-radius:10px}
+.fl-sum h3{font-family:var(--disp);font-size:24px;text-transform:uppercase}
+.fl-sum p{font-size:14px;color:var(--tx2)}.fl-sum .kick{margin:0}
+.fl-warn{color:#ff8a7a!important}
+.fl-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:end}
+.fl-right label,.fl-step{display:grid;gap:4px;font-size:13px;color:var(--mut)}
+.fl-step>div{display:grid;grid-template-columns:44px 1fr 44px;align-items:center;border:1px solid var(--line2);border-radius:8px;height:48px}
+.fl-step button{height:100%;font-size:22px;color:var(--acc)}
+.fl-step b{text-align:center;font:700 22px var(--disp);color:var(--tx)}
+.fl-tg{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line2);border-radius:8px;overflow:hidden}
+.fl-tg button{padding:11px;font-weight:600}.fl-tg button.on{background:var(--acc);color:#0d1b2e}
+.fl-ok{display:flex;flex-wrap:wrap;gap:10px;align-items:center;color:#5ee39a}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.feat input,.feat select,.feat label{min-width:0}
+@media (max-width:900px){.fleet{grid-template-columns:1fr}.fl-right{position:static}}
+@media (max-width:520px){.fl-grid{grid-template-columns:1fr 1fr;gap:8px}.car-t{padding:8px}.car-t b{font-size:13px}.fl-row{grid-template-columns:1fr}.top:not(.solid) .btn.pri{display:none}}
